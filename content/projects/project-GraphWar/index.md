@@ -1,6 +1,6 @@
 ---
-title: "GraphWar Line Generation Program"
-summary: "Developed a Python program that automatically generates piecewise mathematical functions from user clicks to create precise projectile trajectories in the game Graph War."
+title: "GraphWar Line Generation Script"
+summary: "Developed a Python script that automatically generates piecewise mathematical functions from user clicks to create precise projectile trajectories in the game Graph War."
 categories: ["Projects"]
 tags: [ "Programming", "Personal"]
 #externalUrl: ""
