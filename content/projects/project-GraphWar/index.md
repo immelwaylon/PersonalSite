@@ -10,16 +10,14 @@ draft: false
 ---
 ## Intro
 [Graph War](https://store.steampowered.com/app/1899700/Graphwar/) is a 2d game where you write math functions to eliminate the enemy team. However, there's a timer between moves, so it's difficult to write functions that perform well. To solve this, I developed a Python script that automatically generates precise piecewise functions based on user-clicked positions, ensuring accurate shots every time.
-<!--
-        <div class="video-container">
-            <video controls>
-                <source src="https://immelwaylon.github.io/PersonalSite/media/curves.mp4" type="video/mp4">
-                <source src="/PersonalSite/media/curves.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-*Gameplay footage courtesy of [hueyfragic](https://www.youtube.com/@hueyfragic/featured)*
--->
+
+<div class="video-container">
+  <video controls playsinline preload="metadata">
+    <source src="/PersonalSite/media/curves.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 
 ## Line Generation Algorithm
 The script uses opposing absolute value functions to create custom slopes on specific intervals while keeping other sections flat. By combining these functions, the script constructs a piecewise function that passes exactly through user-specified points given the correct y-offset. 
