@@ -52,8 +52,8 @@ The [completed design](https://www.tinkercad.com/things/eUHoCDDXJ5D-snap-in-2-pi
 - Full pivot functionality maintained for comfort
 
 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <img src="/PersonalSite/media/Small/2pin1.png" alt="Completed Modification" style="width: 32%;">
-  <img src="/PersonalSite/media/Small/2pin2.png" alt="Completed Modification" style="width: 32%;">
-  <img src="/PersonalSite/media/Small/2pin3.png" alt="3D Model of modified design" style="width: 32%;">
+  <img src="/PersonalSite/media/ksc75-mod/connector-01.png" alt="Completed modification" style="width: 32%;">
+  <img src="/PersonalSite/media/ksc75-mod/connector-02.png" alt="Completed modification detail" style="width: 32%;">
+  <img src="/PersonalSite/media/ksc75-mod/model-03.png" alt="3D model of modified design" style="width: 32%;">
 </div>
 

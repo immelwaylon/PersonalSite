@@ -35,6 +35,6 @@ The design required multiple iterations to address:
 The [completed model](https://www.tinkercad.com/things/hOMm323wbmz-moaimoyai-head-keycap) includes multiple variations supporting different keyboard switch profiles while maintaining the distinctive Moai appearance.
 
 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <img src="/PersonalSite/media/Small/moai.png" alt="3D model rendering of Moai keycap" style="width: 49%;">
-  <img src="/PersonalSite/media/Small/cover.png" alt="Printed keycap on keyboard" style="width: 49%;">  
+  <img src="/PersonalSite/media/moai-keycaps/model-01.png" alt="3D model rendering of Moai keycap" style="width: 49%;">
+  <img src="/PersonalSite/media/moai-keycaps/printed-02.png" alt="Printed keycap on keyboard" style="width: 49%;">
 </div>

@@ -13,7 +13,7 @@ draft: false
 
 <div class="video-container">
   <video controls playsinline preload="metadata">
-    <source src="/PersonalSite/media/GraphWarDemoVid.mp4" type="video/mp4">
+    <source src="/PersonalSite/media/graph-war/demo.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 </div>
@@ -71,8 +71,8 @@ while (not(stopCommand)):
 ## Results
 The script successfully generates accurate mathematical functions that enable perfect shots in Graph War. These trajectories would be virtually impossible to calculate manually during gameplay.
 <div style="display: flex; gap: 10px;">
-  <img src="/PersonalSite/media/GraphWar/GraphWar1.png" alt="Front" style="width: 49%;">
-  <img src="/PersonalSite/media/GraphWar/GraphWar2.png" alt="Top Left" style="width: 49%;">  
+  <img src="/PersonalSite/media/graph-war/screenshot-01.png" alt="GraphWar script output example" style="width: 49%;">
+  <img src="/PersonalSite/media/graph-war/screenshot-02.png" alt="GraphWar trajectory example" style="width: 49%;">
 </div>
 
 

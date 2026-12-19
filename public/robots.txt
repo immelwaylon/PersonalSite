@@ -1,1 +1,3 @@
 User-agent: *
+Allow: /
+Sitemap: https://immelwaylon.github.io/PersonalSite/sitemap.xml
